@@ -1,0 +1,6 @@
+c = 1/6400  K_1 mass = 1/800  weighted mass = 13/1000
+First-harmonic transform identities for f,h at 81 momenta passed.
+Exact flow identity on 78 configurations passed, 72 with nonzero residual.
+Degree 6 allowed pairings: 12 without t decay: 4
+Degree 8 allowed pairings: 588 without t decay: 0
+Largest power in the Liouville error: -5/8
